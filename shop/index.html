@@ -1,0 +1,189 @@
+﻿<!DOCTYPE html>
+<html lang="ne">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop - Creator Accessories & Gadgets | Mithila Tech Gyan</title>
+<meta name="description" content="Shop content creator accessories and tech gadgets from Mithila Tech Gyan Pvt Ltd.">
+<link rel="stylesheet" href="../assets/css/style.css">
+<style>
+.page-hero{background:linear-gradient(135deg,var(--blue),var(--blue-dark));color:#fff;padding:50px 0;text-align:center;}
+.page-hero h1{font-size:30px;}
+.shop-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:40px 0;}
+.product-card{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 4px 16px rgba(0,0,0,.06);transition:.3s;}
+.product-card:hover{transform:translateY(-5px);box-shadow:0 10px 26px rgba(0,0,0,.12);}
+.product-card .img-wrap{height:160px;background:var(--light-bg);display:flex;align-items:center;justify-content:center;font-size:50px;}
+.product-card .content{padding:16px;}
+.product-card h4{color:var(--blue);font-size:14px;margin-bottom:8px;}
+.product-card .price{color:var(--orange);font-weight:800;font-size:16px;margin-bottom:10px;}
+.product-card .btn{width:100%;justify-content:center;padding:9px;font-size:12px;}
+.category-tabs{display:flex;justify-content:center;gap:10px;margin-bottom:30px;flex-wrap:wrap;}
+.category-tabs button{padding:8px 18px;border:1px solid var(--blue);background:#fff;color:var(--blue);border-radius:20px;font-size:13px;cursor:pointer;font-weight:600;}
+.category-tabs button.active,.category-tabs button:hover{background:var(--blue);color:#fff;}
+@media(max-width:992px){.shop-grid{grid-template-columns:repeat(2,1fr);}}
+@media(max-width:600px){.shop-grid{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <div>टेक्नोलोजी को दुनियाँ मा एउटा नयाँ अयाम — सस्तो र भर्पर्दो सेवाको लागि</div>
+    <div class="social">
+      <a href="mailto:mithilatechgyan@gmail.com">mithilatechgyan@gmail.com</a>
+      <a href="tel:+9779854050551">+977 9854050551</a>
+      <a href="https://youtube.com/@mithilatechgyan2.0" target="_blank">YouTube</a>
+      <a href="https://www.facebook.com/share/1BSU5q15SE/" target="_blank">Facebook</a>
+    </div>
+  </div>
+</div>
+
+<header class="header">
+  <div class="container">
+    <div class="logo-area">
+      <div>
+        <div class="logo-text">मिथिला Tech<span>Gyan</span></div>
+        <div class="tagline">Mithila Tech Gyan Pvt Ltd</div>
+      </div>
+    </div>
+    <div class="header-cta">
+      <a href="https://wa.me/9779854050551" class="btn btn-orange" target="_blank">💬 Get Free Consultation</a>
+    </div>
+  </div>
+</header>
+
+<nav class="navbar">
+  <div class="container">
+    <button class="hamburger-btn" onclick="document.querySelector('.navbar ul').classList.toggle('show')">☰</button>
+    <ul>
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../about.html">About Us</a></li>
+      <li><a href="../services.html">Services</a></li>
+      <li><a href="index.html" class="active">Shop</a></li>
+      <li><a href="../pricing.html">SMM Pricing</a></li>
+      <li><a href="../testimonials.html">Testimonials</a></li>
+      <li><a href="../blog.html">Blog</a></li>
+      <li><a href="../career.html">Career</a></li>
+      <li><a href="../admin/login.html">Admin</a></li>
+      <li><a href="../contact.html">Contact Us</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="page-hero"><div class="container"><h1>Creator Accessories & Gadgets</h1><p>Shop the best tools for content creators and tech enthusiasts</p></div></div>
+
+<section class="container" style="padding-top:40px;">
+  <div class="category-tabs">
+    <button class="active" onclick="filterShop('all', event)">All</button>
+    <button onclick="filterShop('mic', event)">Microphones</button>
+    <button onclick="filterShop('light', event)">Lighting</button>
+    <button onclick="filterShop('mount', event)">Mounts & Tripods</button>
+    <button onclick="filterShop('gadget', event)">Gadgets</button>
+  </div>
+
+  <div class="shop-grid" id="shopGrid">
+    <div class="product-card" data-cat="mic">
+      <div class="img-wrap">🎙️</div>
+      <div class="content"><h4>Wireless Lavalier Microphone</h4><div class="price">Rs. 2,500</div><a href="https://wa.me/9779854050551?text=I'm interested in Wireless Lavalier Microphone" class="btn btn-orange" target="_blank">Order Now</a></div>
+    </div>
+    <div class="product-card" data-cat="light">
+      <div class="img-wrap">💡</div>
+      <div class="content"><h4>Ring Light with Stand (10 inch)</h4><div class="price">Rs. 1,800</div><a href="https://wa.me/9779854050551?text=I'm interested in Ring Light" class="btn btn-orange" target="_blank">Order Now</a></div>
+    </div>
+    <div class="product-card" data-cat="mount">
+      <div class="img-wrap">📱</div>
+      <div class="content"><h4>Phone Tripod Stand</h4><div class="price">Rs. 1,200</div><a href="https://wa.me/9779854050551?text=I'm interested in Phone Tripod" class="btn btn-orange" target="_blank">Order Now</a></div>
+    </div>
+    <div class="product-card" data-cat="gadget">
+      <div class="img-wrap">🎧</div>
+      <div class="content"><h4>Wireless Bluetooth Earbuds</h4><div class="price">Rs. 2,000</div><a href="https://wa.me/9779854050551?text=I'm interested in Bluetooth Earbuds" class="btn btn-orange" target="_blank">Order Now</a></div>
+    </div>
+    <div class="product-card" data-cat="mic">
+      <div class="img-wrap">🎤</div>
+      <div class="content"><h4>USB Condenser Microphone</h4><div class="price">Rs. 3,500</div><a href="https://wa.me/9779854050551?text=I'm interested in USB Condenser Microphone" class="btn btn-orange" target="_blank">Order Now</a></div>
+    </div>
+    <div class="product-card" data-cat="light">
+      <div class="img-wrap">🔦</div>
+      <div class="content"><h4>LED Panel Light Kit</h4><div class="price">Rs. 4,200</div><a href="https://wa.me/9779854050551?text=I'm interested in LED Panel Light" class="btn btn-orange" target="_blank">Order Now</a></div>
+    </div>
+    <div class="product-card" data-cat="mount">
+      <div class="img-wrap">📸</div>
+      <div class="content"><h4>Camera Gimbal Stabilizer</h4><div class="price">Rs. 6,500</div><a href="https://wa.me/9779854050551?text=I'm interested in Gimbal Stabilizer" class="btn btn-orange" target="_blank">Order Now</a></div>
+    </div>
+    <div class="product-card" data-cat="gadget">
+      <div class="img-wrap">🔋</div>
+      <div class="content"><h4>Power Bank 20000mAh</h4><div class="price">Rs. 2,800</div><a href="https://wa.me/9779854050551?text=I'm interested in Power Bank" class="btn btn-orange" target="_blank">Order Now</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="developer-section">
+  <div class="container">
+    <div class="section-title"><h2>WEBSITE DEVELOPED BY</h2></div>
+    <div class="developer-card">
+      <img src="../assets/images/developer.jpg" alt="Raju Mahato - Developer">
+      <div>
+        <h3>Raju Mahato</h3>
+        <p class="role">Nepal's Best and Top Individual App and Website Developer</p>
+        <div class="dev-links">
+          <a href="https://nepalwebsitedeveloper.com" target="_blank">🌐 Portfolio</a>
+          <a href="https://github.com/mahatoraju0509-gif" target="_blank">💻 GitHub</a>
+          <a href="https://www.linkedin.com/in/raju-mahato-nepal-top-developer" target="_blank">🔗 LinkedIn</a>
+          <a href="https://wa.me/819036694264" target="_blank">💬 WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>मिथिला Tech Gyan</h4>
+        <p style="font-size:13px;">पर्सा गाउँपालिका वडा नं. ६, सर्लाही, मधेश प्रदेश, नेपाल</p>
+        <p style="font-size:13px;margin-top:8px;">📞 +977 9854050551</p>
+        <p style="font-size:13px;">✉️ mithilatechgyan@gmail.com</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../about.html">About Us</a></li>
+          <li><a href="../services.html">Services</a></li>
+          <li><a href="index.html">Shop</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="../career.html">Career</a></li>
+          <li><a href="../blog.html">Blog</a></li>
+          <li><a href="../privacy.html">Privacy Policy</a></li>
+          <li><a href="../terms.html">Terms & Conditions</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow Us</h4>
+        <ul>
+          <li><a href="https://youtube.com/@mithilatechgyan2.0" target="_blank">YouTube</a></li>
+          <li><a href="https://www.facebook.com/share/1BSU5q15SE/" target="_blank">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 Mithila Tech Gyan Pvt Ltd. All Rights Reserved. | Founder & CEO: Umesh Kumar Yadav</div>
+  </div>
+</footer>
+
+<script src="../assets/js/script.js"></script>
+<script>
+function filterShop(cat, e){
+  document.querySelectorAll(".category-tabs button").forEach(b => b.classList.remove("active"));
+  e.target.classList.add("active");
+  document.querySelectorAll("#shopGrid .product-card").forEach(item => {
+    item.style.display = (cat === "all" || item.getAttribute("data-cat") === cat) ? "block" : "none";
+  });
+}
+</script>
+</body>
+</html>
